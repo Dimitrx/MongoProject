@@ -1,0 +1,7 @@
+node_modules/
+.env
+.git
+seed.js
+performance-test.js
+README.md
+package-lock.json
